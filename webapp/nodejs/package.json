@@ -20,7 +20,7 @@
     "bcrypt": "^6.0.0",
     "hono": "^4.13.23",
     "mysql2": "^3.26.1",
-    "iron-session": "^8.0.4",
+    "iron-session": "^9.1.1",
     "qrcode": "^1.5.4"
   },
   "devDependencies": {
