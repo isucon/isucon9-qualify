@@ -19,7 +19,7 @@
     "@hono/node-server": "^2.1.11",
     "bcrypt": "^6.0.0",
     "hono": "^4.13.24",
-    "mysql2": "^3.26.1",
+    "mysql2": "^3.26.4",
     "iron-session": "^8.0.4",
     "qrcode": "^1.5.4"
   },
