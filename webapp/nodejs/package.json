@@ -16,7 +16,7 @@
   },
   "license": "ISC",
   "dependencies": {
-    "@hono/node-server": "^2.1.12",
+    "@hono/node-server": "^2.1.13",
     "bcrypt": "^6.0.0",
     "hono": "^5.0.3",
     "mysql2": "^3.26.6",
