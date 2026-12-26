@@ -18,7 +18,7 @@
   "dependencies": {
     "@hono/node-server": "^2.1.13",
     "bcrypt": "^6.0.0",
-    "hono": "^5.0.3",
+    "hono": "^5.0.5",
     "mysql2": "^3.26.6",
     "iron-session": "^8.0.4",
     "qrcode": "^1.5.4"
